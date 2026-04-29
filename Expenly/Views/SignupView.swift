@@ -87,6 +87,7 @@ struct SignupView: View {
                             .padding(.bottom, 20)
                         
                         
+                        
                         // password
                         Text("Password")
                             .font(.subheadline)
